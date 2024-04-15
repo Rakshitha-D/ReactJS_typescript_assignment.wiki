@@ -17,9 +17,9 @@
 * Highest Qualification(optional) - with dropdown selection
 * Certification(optional) - with file type and size constraints
 > Section 3 - Preferences
-* Job(optional)
-* Type(optional)
-* location
+* Job(optional) - with job roles in dropdown selection
+* Type(optional) - with job types in dropdown selection
+* location(optional)
 
 # Dynamic Form
 1. Use JSON schema to make the form dynamic 
