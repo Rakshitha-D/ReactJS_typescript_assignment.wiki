@@ -51,12 +51,19 @@
 > Section 3 - Preferences
 1. Job(optional)
 * optional
+* type - string
 * job roles dropdown selection - entry-level, associate, senior, HR
 2. Type
 * optional
+* type - string
 * job type dropdown selection - internship, Full-time, Part-time
 3. Location
 * optional
+* type - number
+* Pin code -  min-length and max-length should be 6, should not start with zero
+4. On-site/Remote
+* optional
+* type - string
 * location selection - On-site, Remote, Hybrid
 
 # Dynamic Form
