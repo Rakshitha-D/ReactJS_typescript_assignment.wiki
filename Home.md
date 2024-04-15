@@ -14,7 +14,8 @@
 2. Date of Birth
 * type - date
 * required 
-* maxDate(01/01/2006)
+* maxDate(01/01/2006) - should be 18 years ago from todays date
+* minDate - should be 60 years ago from todays date
 3. Gender
 * type - String
 * required
@@ -30,7 +31,7 @@
 6. Aadhar Card Number 
 * required
 * type - integer
-* min-length and max-length - 12 
+* min-length and max-length - 12 should not start with 0 or 1
 7. Mobile Number
 * required
 * type - integer
