@@ -25,8 +25,8 @@
 5. Current Location
 * type - integer
 * required
-* use Pin code - max-length 6
-* or Geolocation API - extract Pin code - max-length of 6
+* use Pin code - min-length and max-length should be 6, should not start with zero
+* or Geolocation API - extract Pin code - min-length and max-length of 6
 6. Aadhar Card Number 
 * required
 * type - integer
