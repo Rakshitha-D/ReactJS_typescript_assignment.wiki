@@ -21,3 +21,6 @@
 * Type(optional)
 * location
 
+# Dynamic Form
+1. Use JSON schema to make the form dynamic 
+2. Validate the data from user using the JSON schema
